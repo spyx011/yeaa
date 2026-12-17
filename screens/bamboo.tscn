@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://nxuoseh3n0km"]
+
+[ext_resource type="PackedScene" uid="uid://ckjam434dco0t" path="res://bambou.blend" id="1_eu4rh"]
+
+[node name="bamboo" type="Node3D" unique_id=2110587213]
+
+[node name="bambou" parent="." unique_id=392052191 instance=ExtResource("1_eu4rh")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -0.5608573, 0, -0.59245753)

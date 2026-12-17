@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://7umk6b0vnyog"]
+
+[ext_resource type="Script" uid="uid://c0tk4yet1h3jl" path="res://code/may_be_the_player.gd" id="1_igylt"]
+[ext_resource type="PackedScene" uid="uid://bogr1i3wwc4c2" path="res://asstes/must be the player/wheelchair_01_4k.fbx" id="1_s7oxn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y3ibi"]
+size = Vector3(0.83148193, 1.1464233, 1.1040039)
+
+[node name="may be the player" type="CharacterBody3D" unique_id=1049030218]
+collision_layer = 255
+collision_mask = 255
+script = ExtResource("1_igylt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=129399399]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0011291504, 0.563385, 0.052001953)
+shape = SubResource("BoxShape3D_y3ibi")
+
+[node name="wheelchair_01_4k" parent="." unique_id=275506440 instance=ExtResource("1_s7oxn")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=126719161]
+transform = Transform3D(-0.9998477, -0.0081261145, 0.015445211, 0, 0.8849877, 0.46561435, -0.017452458, 0.46554345, -0.88485295, 0.3718384, 1.4920505, -0.7413552)

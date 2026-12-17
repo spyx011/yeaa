@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ctmjgcx036m60"]
+
+[ext_resource type="PackedScene" uid="uid://ltenktub20ai" path="res://asstes/the goat/yangjian.fbx" id="1_3gbql"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_crx7y"]
+
+[node name="goat" type="CharacterBody3D" unique_id=1821469324]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=382372653]
+shape = SubResource("BoxShape3D_crx7y")
+
+[node name="yangjian" parent="." unique_id=1037405462 instance=ExtResource("1_3gbql")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2644613, 0, 4.463253)
+
+[node name="SK_mgd_yangjian_01_weapon_01_seq 三尖两刃" parent="yangjian" index="3" unique_id=1191337896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0036627445, 5.9604645e-08, 0.09344548)
+visible = false
+
+[node name="SK_mgd_yangjian_01_weapon_02b 剑 无鞘" parent="yangjian" index="4" unique_id=690551519]
+visible = false
+
+[node name="SK_mgd_yangjian_01_weapon_axe" parent="yangjian" index="5" unique_id=1115275939]
+visible = false
+
+[node name="SK_mgd_yangjian_01_weapon_sword" parent="yangjian" index="6" unique_id=1478260954]
+visible = false
+
+[editable path="yangjian"]
