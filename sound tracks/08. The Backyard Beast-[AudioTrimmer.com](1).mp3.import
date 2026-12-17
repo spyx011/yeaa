@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cg30t6mcn4yje"
+path="res://.godot/imported/08. The Backyard Beast-[AudioTrimmer.com](1).mp3-0f534057dd908851aa08682e38c902fe.mp3str"
+
+[deps]
+
+source_file="res://sound tracks/08. The Backyard Beast-[AudioTrimmer.com](1).mp3"
+dest_files=["res://.godot/imported/08. The Backyard Beast-[AudioTrimmer.com](1).mp3-0f534057dd908851aa08682e38c902fe.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
